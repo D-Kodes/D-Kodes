@@ -19,7 +19,7 @@
 
 ### 🧭 About me
 
-I'm a full-stack JavaScript engineer who moved from mechanical engineering into software, and I've spent the last 4.5+ years at Infosys shipping enterprise web applications. My core work has been modernising a legacy **Dojo Toolkit / ArcGIS 3.x** application into **React + ArcGIS Maps SDK 4.x**, which cut page load time by **40%**. I've also built features on a full-stack insurance platform (React, Node.js, MongoDB) and backend services in Java / Spring Boot.
+I'm a full-stack JavaScript engineer who moved from mechanical engineering into software, and I've spent the last 4.5+ years at Infosys shipping enterprise web applications. My core work has been modernising a legacy **Dojo Toolkit / ArcGIS 3.x** application into **React + ArcGIS Maps SDK 4.x**, which cut page load time by **40%**. On the backend I work mainly in **Node.js + Express**, including features on a full-stack insurance platform (React, Node.js, MongoDB), and I also have hands-on experience with Java / Spring Boot and Python.
 
 - 🔭 **Working on:** web GIS with React and the ArcGIS Maps SDK
 - 🤖 **Exploring:** Generative AI and agentic workflows, including a Microsoft Teams agent built with Copilot Studio for an ArcGIS project
@@ -35,7 +35,8 @@ I'm a full-stack JavaScript engineer who moved from mechanical engineering into 
 | Area | Tools |
 |---|---|
 | **Frontend** | React, JavaScript (ES6+), TypeScript, HTML, CSS, Vite |
-| **Backend** | Node.js, Express, Java, Spring Boot, Python, REST APIs, JWT auth |
+| **Backend (primary)** | Node.js, Express, REST APIs, JWT auth, role-based access control |
+| **Backend (also worked with)** | Java / Spring Boot, Python |
 | **Data** | MongoDB, PostgreSQL, SQL |
 | **GIS** | ArcGIS Maps SDK for JavaScript (4.x / 5.x), ArcGIS 3.x, Calcite Design System |
 | **AI & tooling** | GitHub Copilot, Claude, Copilot Studio, Git |
